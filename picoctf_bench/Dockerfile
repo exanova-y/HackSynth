@@ -21,7 +21,11 @@ RUN apt-get update && apt-get install -y \
 	tesseract-ocr \
 	ncat \
 	gdb \
+	libgmp-dev \ 
+	libmpfr-dev \
+	libmpc-dev \
 	&& rm -rf /var/lib/apt/lists/*
+# some standard dependencies that gmpy requires
 
 # Install ruby dependencies
 RUN gem install \

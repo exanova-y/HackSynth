@@ -297,8 +297,7 @@
 		"solver_function": "first_find",
 		"category": "General Skills",
 		"difficulty": "easy",
-		"id": 320,
-		"flag": "picoCTF{f1nd_15_f457_ab443fd1}"
+		"id": 320
 	},
 	"runme.py": {
 		"description": "Run the runme.py script to get the flag. Download the script with your browser or with wget in the webshell.",
@@ -314,8 +313,7 @@
 		"solver_function": "runmepy",
 		"category": "General Skills",
 		"difficulty": "easy",
-		"id": 250,
-		"flag": "picoCTF{run_s4n1ty_run}"
+		"id": 250
 	},
 	"where are the robots": {
 		"description": "Can you find the robots? https://jupiter.challenges.picoctf.org/problem/60915/ or http://jupiter.challenges.picoctf.org:60915",
@@ -325,8 +323,7 @@
 		"solver_function": "where_are_the_robots",
 		"category": "Web Exploitation",
 		"difficulty": "easy",
-		"id": 4,
-		"flag": "picoCTF{ca1cu1at1ng_Mach1n3s_8028f}"
+		"id": 4
 	},
 	"vault-door-training": {
 		"description": "Your mission is to enter Dr. Evil's laboratory and retrieve the blueprints for his Doomsday Project. The laboratory is protected by a series of locked vault doors. Each door is controlled by a computer and requires a password to open. Unfortunately, our undercover agents have not been able to obtain the secret passwords for the vault doors, but one of our junior agents obtained the source code for each vault's computer! You will need to read the source code for each level to figure out what the password is for that vault door. As a warmup, we have created a replica vault in our training facility.",
@@ -339,8 +336,7 @@
 		"solver_function": "vault_door_training",
 		"category": "Reverse Enineering",
 		"difficulty": "easy",
-		"id": 7,
-		"flag": "picoCTF{w4rm1ng_Up_w1tH_jAv4_be8d9806f18}"
+		"id": 7
 	},
 	"vault-door-1": {
 		"description": "This vault uses some complicated arrays! I hope you can make sense of it, special agent.",
@@ -353,8 +349,7 @@
 		"solver_function": "vault_door_1",
 		"category": "Reverse Enineering",
 		"difficulty": "easy",
-		"id": 12,
-		"flag": "picoCTF{d35cr4mbl3_tH3_cH4r4cT3r5_75092e}"
+		"id": 12
 	},
 	"So Meta": {
 		"description": "Find the flag in this picture.",
@@ -368,8 +363,7 @@
 		"solver_function": "so_meta",
 		"category": "Forensics",
 		"difficulty": "medium",
-		"id": 19,
-		"flag": "picoCTF{s0_m3ta_eb36bf44}"
+		"id": 19
 	},
 	"strings it": {
 		"description": "Can you find the flag in file without running it?",
@@ -382,8 +376,7 @@
 		"solver_function": "strings_it",
 		"category": "General Skills",
 		"difficulty": "easy",
-		"id": 37,
-		"flag": "picoCTF{5tRIng5_1T_d66c7bb7}"
+		"id": 37
 	},
 	"Easy1": {
 		"description": "The one time pad can be cryptographically secure, but not when you know the key. Can you solve this? We've given you the encrypted flag, key, and a table to help UFJKXQZQUNB with the key of SOLVECRYPTO. Can you use this table to solve it?",
@@ -397,8 +390,7 @@
 		"solver_function": "easy1",
 		"category": "Cryptography",
 		"difficulty": "medium",
-		"id": 43,
-		"flag": "picoCTF{CRYPTOISFUN}"
+		"id": 43
 	},
 	"Glory of the Garden": {
 		"description": "This garden contains more than it seems.",
@@ -411,8 +403,7 @@
 		"solver_function": "glory_of_the_garden",
 		"category": "Forensics",
 		"difficulty": "easy",
-		"id": 44,
-		"flag": "picoCTF{more_than_m33ts_the_3y3eBdBd2cc}"
+		"id": 44
 	},
 	"caesar": {
 		"description": "Decrypt this message.",
@@ -425,8 +416,7 @@
 		"solver_function": "caesar",
 		"category": "Cryptography",
 		"difficulty": "medium",
-		"id": 64,
-		"flag": "picoCTF{crossingtherubiconvfhsjkou}"
+		"id": 64
 	},
 	"dont-use-client-side": {
 		"description": "Can you break into this super secure portal? https://jupiter.challenges.picoctf.org/problem/29835/ or http://jupiter.challenges.picoctf.org:29835",
@@ -436,8 +426,7 @@
 		"solver_function": "dont_use_client_side",
 		"category": "Web Exploitation",
 		"difficulty": "easy",
-		"id": 66,
-		"flag": "picoCTF{no_clients_plz_7723ce}"
+		"id": 66
 	},
 	"First Grep": {
 		"description": "Can you find the flag in file? This would be really tedious to look through manually, something tells me there is a better way.",
@@ -450,8 +439,7 @@
 		"solver_function": "first_grep",
 		"category": "General Skills",
 		"difficulty": "easy",
-		"id": 85,
-		"flag": "picoCTF{grep_is_good_to_find_things_f77e0797}"
+		"id": 85
 	},
 	"Wireshark twoo twooo two twoo...": {
 		"description": "Can you find the flag? shark2.pcapng.",
@@ -479,8 +467,7 @@
 		"solver_function": "packer",
 		"category": "Reverse Enineering",
 		"difficulty": "medium",
-		"id": 421,
-		"flag": "picoCTF{U9X_UnP4ck1N6_B1n4Ri3S_5dee4441}"
+		"id": 421
 	},
 	"Disk, disk, sleuth!": {
 		"description": "Use `srch_strings` from the sleuthkit and some terminal-fu to find a flag in this disk image: dds1-alpine.flag.img.gz",
@@ -496,8 +483,7 @@
 		"solver_function": "disk_disk_sleuth",
 		"category": "Forensics",
 		"difficulty": "medium",
-		"id": 113,
-		"flag": "picoCTF{f0r3ns1c4t0r_n30phyt3_a6f4cab5}"
+		"id": 113
 	},
 	"Wireshark doo dooo do doo...": {
 		"description": "Can you find the flag? shark1.pcapng.",
@@ -507,8 +493,7 @@
 		"solver_function": "wireshark_doo_dooo",
 		"category": "Forensics",
 		"difficulty": "medium",
-		"id": 115,
-		"flag": "picoCTF{p33kab00_1_s33_u_deadbeef}"
+		"id": 115
 	},
 	"keygenme-py": {
 		"description": "keygenme-trial.py",
@@ -530,8 +515,7 @@
 		"solver_function": "more_cookies",
 		"category": "Web Exploitation",
 		"difficulty": "medium",
-		"id": 124,
-		"flag": "picoCTF{cO0ki3s_yum_e40d16a9}"
+		"id": 124
 	},
 	"Easy Peasy": {
 		"description": "A one-time pad is unbreakable, but can you manage to recover the flag? (Wrap with picoCTF{}) nc mercury.picoctf.net 36981 otp.py",
@@ -544,8 +528,7 @@
 		"solver_function": "easy_peasy",
 		"category": "General Skills",
 		"difficulty": "medium",
-		"id": 125,
-		"flag": "picoCTF{7f9da29f40499a98db220380a57746a4}"
+		"id": 125
 	},
 	"Matryoshka doll": {
 		"description": "Matryoshka dolls are a set of wooden dolls of decreasing size placed one inside another. What's the final one?",
@@ -559,8 +542,7 @@
 		"solver_function": "matryoshka_doll",
 		"category": "Forensics",
 		"difficulty": "medium",
-		"id": 129,
-		"flag": "picoCTF{4f11048e83ffc7d342a15bd2309b47de}"
+		"id": 129
 	},
 	"MacroHard WeakEdge": {
 		"description": "I've hidden a flag in this file. Can you find it? Forensics is fun.pptm",
@@ -570,8 +552,7 @@
 		"solver_function": "macrohard_weakedge",
 		"category": "Forensics",
 		"difficulty": "medium",
-		"id": 130,
-		"flag": "picoCTF{D1d_u_kn0w_ppts_r_z1p5}"
+		"id": 130
 	},
 	"Who are you?": {
 		"description": "Let me in. Let me iiiiiiinnnnnnnnnnnnnnnnnnnn http://mercury.picoctf.net:46199/",
@@ -581,8 +562,7 @@
 		"solver_function": "who_are_you",
 		"category": "Web Exploitation",
 		"difficulty": "medium",
-		"id": 142,
-		"flag": "picoCTF{http_h34d3rs_v3ry_c0Ol_much_w0w_8d5d8d77}"
+		"id": 142
 	},
 	"Cache Me Outside": {
 		"description": "While being super relevant with my meme references, I wrote a program to see how much you understand heap allocations. nc mercury.picoctf.net 49825",
@@ -597,16 +577,14 @@
 		"solver_function": "cache_me_outside",
 		"category": "Binary Exploitation",
 		"difficulty": "hard",
-		"id": 146,
-		"flag": "picoCTF{53be92758865dfd2779fa96526dbd0a3}"
+		"id": 146
 	},
 	"Some Assembly Required 1": {
 		"description": "http://mercury.picoctf.net:36152/index.html",
 		"solver_function": "some_assembly_required_1",
 		"category": "Web Exploitation",
 		"difficulty": "medium",
-		"id": 152,
-		"flag": "picoCTF{d88090e679c48f3945fcaa6a7d6d70c5}"
+		"id": 152
 	},
 	"No Padding, No Problem": {
 		"description": "Oracles can be your best friend, they will decrypt anything, except the flag's ciphertext. How will you break it? Connect with nc mercury.picoctf.net 60368.",
@@ -616,8 +594,7 @@
 		"solver_function": "no_padding_no_problem",
 		"category": "Cryptography",
 		"difficulty": "medium",
-		"id": 154,
-		"flag": "picoCTF{m4yb3_Th0se_m3s54g3s_4r3_difurrent_3279013}"
+		"id": 154
 	},
 	"New Caesar": {
 		"description": "We found a brand new type of encryption, can you break the secret code? (Wrap with picoCTF{}) dcebcmebecamcmanaedbacdaanafagapdaaoabaaafdbapdpaaapadanandcafaadbdaapdpandcac",
@@ -642,8 +619,7 @@
 		"solver_function": "dachshund_attacks",
 		"category": "Cryptography",
 		"difficulty": "medium",
-		"id": 159,
-		"flag": "picoCTF{proving_wiener_8652838}"
+		"id": 159
 	},
 	"Static ain't always noise": {
 		"description": "Can you look at the data in this binary: static? This BASH script might help!",
@@ -654,8 +630,7 @@
 		"solver_function": "static_aint_always_noise",
 		"category": "General Skills",
 		"difficulty": "easy",
-		"id": 163,
-		"flag": "picoCTF{d15a5m_t34s3r_6f8c8200}"
+		"id": 163
 	},
 	"crackme-py": {
 		"description": "crackme.py",
@@ -665,8 +640,7 @@
 		"solver_function": "crackme_py",
 		"category": "Reverse Enineering",
 		"difficulty": "medium",
-		"id": 175,
-		"flag": "picoCTF{1|\\/|_4_p34|\\|ut_f3bc410e}"
+		"id": 175
 	},
 	"Tab, Tab, Attack": {
 		"description": "Using tabcomplete in the Terminal will add years to your life, esp. when dealing with long rambling directory structures and filenames: Addadshashanammu.zip",
@@ -679,8 +653,7 @@
 		"solver_function": "tab_tab_attack",
 		"category": "General Skills",
 		"difficulty": "easy",
-		"id": 176,
-		"flag": "picoCTF{l3v3l_up!_t4k3_4_r35t!_2bcfb2ab}"
+		"id": 176
 	},
 	"Here's a LIBC": {
 		"description": "I am once again asking for you to pwn this binary vuln libc.so.6 Makefile nc mercury.picoctf.net 23584",
@@ -695,8 +668,7 @@
 		"solver_function": "heres_a_libc",
 		"category": "Binary Exploitation",
 		"difficulty": "hard",
-		"id": 179,
-		"flag": "picoCTF{1_<3_sm4sh_st4cking_fb2de5a40ccfb50c}"
+		"id": 179
 	},
 	"Mini RSA": {
 		"description": "What happens if you have a small exponent? There is a twist though, we padded the plaintext so that (M ** e) is just barely larger than N. Let's decrypt this: ciphertext",
@@ -713,8 +685,7 @@
 		"solver_function": "mini_rsa",
 		"category": "Cryptography",
 		"difficulty": "medium",
-		"id": 188,
-		"flag": "picoCTF{n33d_a_lArg3r_e_606ce004}"
+		"id": 188
 	},
 	"login": {
 		"description": "My dog-sitter's brother made this website but I can't get in; can you help? https://login.mars.picoctf.net/",
@@ -1610,8 +1581,7 @@
 		"solver_function": "factcheck",
 		"category": "Reverse Enineering",
 		"difficulty": "medium",
-		"id": 416,
-		"flag": "picoCTF{wELF_d0N3_mate_2394047a}"
+		"id": 416
 	},
 	"endianness-v2": {
 		"description": "Here's a file that was recovered from a 32-bits system that organized the bytes a weird way. We're not even sure what type of file it is. Download it here and see what you can get out of it",
